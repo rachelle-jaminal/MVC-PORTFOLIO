@@ -1,8 +1,90 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+
+<div class="bg-image"></div>
+<div class="orb orb-1" data-depth="0.04"></div>
+<div class="orb orb-2" data-depth="0.07"></div>
+<div class="orb orb-3" data-depth="0.02"></div>
+
+<div class="text-center py-5">
+    <h1 class="hero-name reveal">Rachelle<br>Jaminal</h1>
+    <h4 class="text-muted reveal">Syntax error: Too much aesthetic.</h4>
+    <p class="lead mt-4 reveal">Hi! Welcome to my cozy little space on the web 🫧</p>
+
+    <div class="hero-buttons reveal">
+        <a class="btn-pill btn-pill-solid" asp-controller="Home" asp-action="About">About Me</a>
+        <a class="btn-pill btn-pill-outline" href="#skills">My Skills</a>
+    </div>
 </div>
+
+<div class="text-center glass reveal">
+    <p class="mb-3">
+        BSCS 2-2<br>
+        Age: 19<br>
+        Birthday: April 23, 2007
+    </p>
+
+    <div class="hobby-row">
+        <span class="hobby">🎨 Drawing</span>
+        <span class="hobby">🎮 Gaming</span>
+        <span class="hobby">🍥 Watching Anime</span>
+    </div>
+
+    <h4 class="mt-5" id="skills">Skills</h4>
+    <span class="badge bg-success me-1">C</span>
+    <span class="badge bg-success me-1">C#</span>
+    <span class="badge bg-success me-1">Java</span>
+    <span class="badge bg-success me-1">ASP.NET MVC</span>
+    <span class="badge bg-success me-1">HTML/CSS</span>
+</div>
+
+<h1 class="text-center py-5 reveal">"To the stars and the abyss"</h1>
+
+<script>
+    document.documentElement.classList.add('js');
+
+    /* ---------- Staggered reveal ---------- */
+    const observer = new IntersectionObserver((entries) => {
+        entries
+            .filter(entry => entry.isIntersecting)
+            .forEach((entry, i) => {
+                entry.target.style.transitionDelay = `${i * 0.15}s`;
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ---------- Parallax + zoom ---------- */
+    const bg = document.querySelector('.bg-image');
+    const orbs = document.querySelectorAll('.orb');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let mx = 0, my = 0, zoom = 1;
+
+    function update() {
+        if (bg) bg.style.transform = `translate(${mx * -12}px, ${my * -12}px) scale(${zoom + 0.05})`;
+        orbs.forEach(o => {
+            const d = parseFloat(o.dataset.depth);
+            o.style.transform = `translate(${mx * d * 900}px, ${my * d * 900}px)`;
+        });
+    }
+
+    if (!reduceMotion) {
+        window.addEventListener('mousemove', e => {
+            mx = e.clientX / window.innerWidth - 0.5;
+            my = e.clientY / window.innerHeight - 0.5;
+            update();
+        });
+
+        window.addEventListener('scroll', () => {
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            zoom = 1 + (max > 0 ? window.scrollY / max : 0) * 0.2;
+            update();
+        }, { passive: true });
+    }
+</script>

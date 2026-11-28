@@ -1,31 +1,66 @@
-html {
-  font-size: 14px;
+.pill-nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: min(92%, 760px);
+    padding: 0.55rem 0.6rem 0.55rem 1.4rem;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 50rem;
+    box-shadow: 0 8px 24px rgba(95, 127, 91, 0.15);
 }
 
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+.pill-nav .brand {
+    font-weight: 700;
+    color: #5f7f5b;
+    text-decoration: none;
+    white-space: nowrap;
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+.pill-nav .nav-links {
+    display: flex;
+    gap: 1.8rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-html {
-  position: relative;
-  min-height: 100%;
+.pill-nav .nav-links a {
+    color: #4a4a48;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
 }
 
-body {
-  margin-bottom: 60px;
+.pill-nav .nav-links a:hover {
+    color: #5f7f5b;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.pill-nav .nav-btn {
+    background-color: #8fae8b;
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.55rem 1.3rem;
+    border-radius: 50rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.pill-nav .nav-btn:hover {
+    background-color: #5f7f5b;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 576px) {
+    .pill-nav { gap: 0.8rem; padding-left: 1rem; }
+    .pill-nav .nav-links { gap: 0.9rem; }
 }
