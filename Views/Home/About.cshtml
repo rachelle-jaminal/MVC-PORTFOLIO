@@ -2,88 +2,94 @@
     ViewData["Title"] = "About";
 }
 
-<section class="about container">
-    <div class="row g-4">
+<link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
 
-        <aside class="col-lg-4">
-            <div class="side-card">
-                <img src="~/images/about.jpg" alt="Photo of Dominic" class="about-photo" />
+<div class="bg-image"></div>
+<div class="orb orb-1" data-depth="0.04"></div>
+<div class="orb orb-2" data-depth="0.07"></div>
 
-                <h3 class="block-title">Contact</h3>
-                <ul class="contact-list">
-                    <li><i class="bi bi-telephone"></i><span>09956425614</span></li>
-                    <li><i class="bi bi-envelope"></i><a href="mailto:Dominiccatequista3@gmail.com">Dominiccatequista3@gmail.com</a></li>
-                    <li><i class="bi bi-geo-alt"></i><span>Quezon City, Philippines</span></li>
-                </ul>
+<div class="about-wrap">
+    <h2 class="about-title reveal">About Me</h2>
 
-                <h3 class="block-title">Find me online</h3>
-                <div class="social-grid">
-                    <a href="https://github.com/Pluto223633" class="social-btn" target="_blank" rel="noopener"><i class="bi bi-github"></i><span>GitHub</span></a>
-                    <a href="https://www.linkedin.com/in/dominic-catequista-10971644b?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-btn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
-                    <a href="https://web.facebook.com/d0m1n1c123" class="social-btn" target="_blank" rel="noopener"><i class="bi bi-facebook"></i><span>Facebook</span></a>
-                    <a href="https://discordapp.com/users/897466286441910322" class="social-btn" target="_blank" rel="noopener"><i class="bi bi-discord"></i><span>Discord</span></a>
-                </div>
-            </div>
-        </aside>
+    <div class="glass about-card reveal">
+        <img src="~/images/avatar.jpg" class="about-photo" alt="Rachelle">
+        <p>
+            Hi! I'm Rachelle, a 2nd-year Computer Science student at PUP. I love turning everyday ideas into quiet, cozy spaces 🌿, the kind of places where you can slow down for a moment.
+            That's what draws me to building for the web: watching a blank page slowly become something calm, welcoming, and a little personal ☁️
+        </p>
 
-        <div class="col-lg-8">
-            <div class="row g-4">
+         <p>
+            Outside of class, most of my free time goes to drawing 🎨, gaming 🎮, and watching anime 🍥.
+            Drawing is where I feel most expressive, whether I'm sketching characters or just playing with shapes and colors. Gaming and anime are how I unwind,
+            and they've shaped the way I see stories, art, and design. I'm always picking up little ideas from the worlds I spend time in.
+        </p>
 
-                <div class="col-md-6">
-                    <h2 class="section-title">Personal Information</h2>
-                    <dl class="info-grid">
-                        <dt>Name</dt>        <dd>Dominic B. Catequista</dd>
-                        <dt>Age</dt>         <dd>20</dd>
-                        <dt>Address</dt>     <dd>Quezon City, Philippines</dd>
-                        <dt>Gender</dt>      <dd>Male</dd>
-                        <dt>Civil Status</dt><dd>Single</dd>
-                        <dt>Citizenship</dt> <dd>Filipino</dd>
-                        <dt>Religion</dt>    <dd>Roman Catholic</dd>
-                    </dl>
-                </div>
-
-                <div class="col-md-6">
-                    <h2 class="section-title">Tech Stack</h2>
-                    <ul class="skills">
-                        <li class="skill">
-                            <div class="skill-top"><span>C</span><span class="level">Average</span></div>
-                            <div class="bar"><div class="fill" style="width: 60%"></div></div>
-                        </li>
-                        <li class="skill">
-                            <div class="skill-top"><span>C#</span><span class="level">Beginner</span></div>
-                            <div class="bar"><div class="fill" style="width: 30%"></div></div>
-                        </li>
-                        <li class="skill">
-                            <div class="skill-top"><span>SQL Script</span><span class="level">Beginner</span></div>
-                            <div class="bar"><div class="fill" style="width: 30%"></div></div>
-                        </li>
-                        <li class="skill">
-                            <div class="skill-top"><span>Java</span><span class="level">Average</span></div>
-                            <div class="bar"><div class="fill" style="width: 60%"></div></div>
-                        </li>
-                        <li class="skill">
-                            <div class="skill-top"><span>ASP.NET MVC</span><span class="level">Beginner</span></div>
-                            <div class="bar"><div class="fill" style="width: 30%"></div></div>
-                        </li>
-                        <li class="skill">
-                            <div class="skill-top"><span>HTML/CSS</span><span class="level">Average</span></div>
-                            <div class="bar"><div class="fill" style="width: 60%"></div></div>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <hr class="divider" />
-
-            <p class="bio">
-                I am a second-year Computer Science student with an interest in software development
-                and technology. I enjoy exploring programming concepts, solving problems, and
-                continuously expanding my technical knowledge. I am currently developing my skills in
-                various programming languages and web development technologies as I work toward
-                becoming a competent software developer.
-            </p>
-        </div>
-
+        <p>
+            What ties everything together is a love for soft vibes, clean lines, and gentle creativity ✨ I appreciate designs that feel simple yet thoughtful,
+            and I'm learning that good code and good art share a lot in common: both are about making choices with care. As I grow as a student and developer,
+            I hope to build projects that feel just as comforting as they are useful&nbsp;🌱
+        </p>
     </div>
-</section>
+</div>
+
+<div class="socials reveal">
+        <h4>Find me here</h4>
+        <div class="social-row">
+            <a class="social" href="https://github.com/rachelle-jaminal" target="_blank" rel="noopener">💻 GitHub</a>
+            <a class="social" href="https://www.instagram.com/ych.lll?lqvp=bmJ5a3R5eGIxamx2" target="_blank" rel="noopener">📸 Instagram</a>
+            <a class="social" href="https://www.facebook.com/share/1FGreDir4r/" target="_blank" rel="noopener">💬 Facebook</a>
+            <a class="social" href="mailto:jaminal.rachelle.medina@gmail.com">✉️ Email</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.documentElement.classList.add('js');
+
+    /* ---------- Reveal ---------- */
+    const items = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    items.forEach((el, i) => {
+        el.style.transitionDelay = `${i * 0.15}s`;
+        observer.observe(el);
+    });
+
+    /* ---------- Parallax + zoom ---------- */
+    const bg = document.querySelector('.bg-image');
+    const orbs = document.querySelectorAll('.orb');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let mx = 0, my = 0, zoom = 1;
+
+    function update() {
+        if (bg) bg.style.transform = `translate(${mx * -12}px, ${my * -12}px) scale(${zoom + 0.05})`;
+        orbs.forEach(o => {
+            const d = parseFloat(o.dataset.depth);
+            o.style.transform = `translate(${mx * d * 900}px, ${my * d * 900}px)`;
+        });
+    }
+
+    if (!reduceMotion) {
+        window.addEventListener('mousemove', e => {
+            mx = e.clientX / window.innerWidth - 0.5;
+            my = e.clientY / window.innerHeight - 0.5;
+            update();
+        });
+
+        window.addEventListener('scroll', () => {
+            const max = document.documentElement.scrollHeight - window.innerHeight;
+            zoom = 1 + (max > 0 ? window.scrollY / max : 0) * 0.2;
+            update();
+        }, { passive: true });
+    }
+</script>
+
+ 
